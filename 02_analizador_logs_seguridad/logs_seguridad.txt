@@ -1,0 +1,9 @@
+2026-12-27 08:10:15 | INFO | Usuario: yamir | IP: 192.168.1.20 | Evento: LOGIN_SUCCESS
+2026-12-27 08:12:30 | WARNING | Usuario: admin | IP: 185.220.101.10 | Evento: LOGIN_FAILED
+2026-12-27 08:12:45 | WARNING | Usuario: admin | IP: 185.220.101.10 | Evento: LOGIN_FAILED
+2026-12-27 08:13:02 | WARNING | Usuario: admin | IP: 185.220.101.10 | Evento: LOGIN_FAILED
+2026-12-27 08:14:10 | INFO | Usuario: yamir | IP: 192.168.1.20 | Evento: LOGOUT
+2026-12-27 08:16:25 | WARNING | Usuario: root | IP: 45.155.205.233 | Evento: LOGIN_FAILED
+2026-12-27 08:17:40 | INFO | Usuario: yamir | IP: 192.168.1.20 | Evento: LOGIN_SUCCESS
+2026-12-27 08:18:55 | ERROR | Usuario: admin | IP: 185.220.101.10 | Evento: ACCOUNT_LOCKED
+2026-12-27 08:20:10 | WARNING | Usuario: admin | IP: 185.220.101.10 | Evento: LOGIN_FAILED

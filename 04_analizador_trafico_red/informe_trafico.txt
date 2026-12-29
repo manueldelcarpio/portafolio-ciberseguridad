@@ -1,0 +1,13 @@
+INFORME DE ANALISIS DE TRAFICO DE RED
+=======================================================
+
+Fecha del analisis: 2026-12-28 16:48:55
+
+RESUMEN ESTADISTICO
+Total de paquetes: 10
+Paquetes IPv4: 10
+Paquetes TCP: 4
+Paquetes UDP: 6
+
+ALERTAS DE SEGURIDAD
+No se detectaron puertos sensibles.

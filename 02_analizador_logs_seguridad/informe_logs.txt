@@ -1,0 +1,7 @@
+INFORME DE ANALISIS DE LOGS DE SEGURIDAD
+=======================================================
+
+Proyecto 02 - Analizador de Logs
+Total de registros: 9
+Intentos fallidos: 5
+Cuentas bloqueadas: 1

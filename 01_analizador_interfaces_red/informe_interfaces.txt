@@ -1,0 +1,80 @@
+=======================================================
+INFORME DE ANALISIS DE INTERFACES DE RED
+Fecha de ejecucion: 26/12/2026 23:56:15
+=======================================================
+
+Interfaz: Ethernet
+Estado: DOWN (Inactiva)
+MAC: 6C-24-08-15-98-FC
+IPv4: 169.254.173.98
+Clasificación: APIPA (ENLACE LOCAL)
+Observación: Interfaz inactiva (DOWN)
+Observación: Revisar configuracion DHCP: direccion APIPA
+Prioridad: MEDIA
+
+Interfaz: Conexión de área local* 1
+Estado: DOWN (Inactiva)
+MAC: E2-0A-F6-86-32-1F
+IPv4: 169.254.139.222
+Clasificación: APIPA (ENLACE LOCAL)
+Observación: Interfaz inactiva (DOWN)
+Observación: Revisar configuracion DHCP: direccion APIPA
+Prioridad: MEDIA
+
+Interfaz: Conexión de área local* 2
+Estado: DOWN (Inactiva)
+MAC: F2-0A-F6-86-32-1F
+IPv4: 169.254.34.84
+Clasificación: APIPA (ENLACE LOCAL)
+Observación: Interfaz inactiva (DOWN)
+Observación: Revisar configuracion DHCP: direccion APIPA
+Prioridad: MEDIA
+
+Interfaz: VMware Network Adapter VMnet1
+Estado: UP (Activa)
+MAC: 00-50-56-C0-00-01
+IPv4: 192.168.80.1
+Clasificación: IP PRIVADA
+Observación: Sin observaciones iniciales
+Prioridad: SIN ALERTAS
+
+Interfaz: VMware Network Adapter VMnet8
+Estado: UP (Activa)
+MAC: 00-50-56-C0-00-08
+IPv4: 192.168.126.1
+Clasificación: IP PRIVADA
+Observación: Sin observaciones iniciales
+Prioridad: SIN ALERTAS
+
+Interfaz: Wi-Fi
+Estado: UP (Activa)
+MAC: E0-0A-F6-86-32-1F
+IPv4: 192.168.1.50
+Clasificación: IP PRIVADA
+Observación: Sin observaciones iniciales
+Prioridad: SIN ALERTAS
+
+Interfaz: Conexión de red Bluetooth
+Estado: DOWN (Inactiva)
+MAC: E0-0A-F6-86-32-20
+IPv4: 169.254.205.196
+Clasificación: APIPA (ENLACE LOCAL)
+Observación: Interfaz inactiva (DOWN)
+Observación: Revisar configuracion DHCP: direccion APIPA
+Prioridad: MEDIA
+
+Interfaz: Loopback Pseudo-Interface 1
+Estado: UP (Activa)
+IPv4: 127.0.0.1
+Clasificación: LOOPBACK
+Observación: Sin observaciones iniciales
+Prioridad: SIN ALERTAS
+
+=======================================================
+RESUMEN EJECUTIVO
+=======================================================
+Total de interfaces: 8
+Interfaces activas: 4
+Interfaces inactivas: 4
+Prioridad MEDIA: 4
+Sin alertas iniciales: 4
