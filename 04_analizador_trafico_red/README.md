@@ -1,12 +1,12 @@
-Proyecto 04 – Analizador de Tráfico de Red con Python y Scapy
+# Proyecto 04 – Analizador de Tráfico de Red con Python y Scapy
 
-Descripción
+## 1. Descripción
 
 Herramienta desarrollada en Python que permite capturar y analizar paquetes de red utilizando la biblioteca Scapy.
 
 El proyecto tiene como finalidad practicar fundamentos de análisis de tráfico de red y desarrollar habilidades iniciales relacionadas con el trabajo de un Analista de Ciberseguridad SOC Nivel 1.
 
-Objetivos
+## 2. Objetivos
 
 Capturar paquetes de red.
 
@@ -22,7 +22,7 @@ Generar estadísticas básicas del tráfico capturado.
 
 Crear un informe de resultados en formato TXT.
 
-Tecnologías utilizadas
+## 3. Tecnologías utilizadas
 
 Python 3
 
@@ -34,7 +34,7 @@ Visual Studio Code
 
 Sistema operativo Windows
 
-Funcionalidades
+## 4. Funcionalidades
 
 Captura de paquetes: captura hasta 10 paquetes o finaliza después de 20 segundos.
 
@@ -44,13 +44,13 @@ Identificación de servicios: reconoce servicios asociados a determinados puerto
 
 Detección de puertos sensibles: identifica comunicaciones TCP relacionadas con SSH (22), Telnet (23), SMB (445) y RDP (3389).
 
-Estadísticas: contabiliza paquetes capturados, IPv4, TCP, UDP, HTTPS, DNS y otros.
+Estadísticas: contabiliza los paquetes capturados y los clasifica en IPv4, TCP, UDP, paquetes TCP asociados al puerto 443 (HTTPS), paquetes UDP asociados al puerto 53 (DNS) y otros.
 
 Generación de alertas: informa sobre coincidencias con los puertos sensibles configurados.
 
 Informe automático: genera el archivo informe_trafico.txt con los resultados del análisis.
 
-Estructura del proyecto
+## 5. Estructura del proyecto
 
 04_analizador_trafico_red/
 │
@@ -58,15 +58,19 @@ Estructura del proyecto
 ├── informe_trafico.txt
 └── README.md
 
-Ejecución
+## 6. Ecución
 
 Desde la terminal de Visual Studio Code, ejecutar:
 
+Instalar Scapy:
+
+python -m pip install scapy
+
+Nota: En Windows se requiere Npcap instalado y una configuración de captura compatible. Puede ser necesario ejecutar Visual Studio Code con permisos de administrador.
+
 python analizador_trafico.py
 
-La captura de tráfico puede requerir permisos adecuados y una configuración compatible de Npcap.
-
-Consideraciones técnicas
+## 7. Consideraciones técnicas
 
 La identificación de servicios se basa principalmente en los números de puerto; no confirma por sí sola el servicio o aplicación real.
 
@@ -78,20 +82,28 @@ La prueba controlada de puertos sensibles utiliza un paquete sintético en memor
 
 Esta herramienta es un ejercicio introductorio y no sustituye una plataforma SIEM ni un sistema de monitoreo continuo.
 
-Aplicación en un entorno SOC Nivel 1
+El análisis detallado de protocolos se centra en paquetes IPv4 con información TCP o UDP. Los paquetes IPv6 y ARP pueden aparecer durante la captura, pero no se analizan con el mismo nivel de detalle.
 
-Este proyecto permite practicar habilidades iniciales de un analista SOC:
+## 8. Aplicación en un entorno SOC Nivel 1
 
-Observación del tráfico de red.
+- Este proyecto permite practicar habilidades iniciales de un analista SOC:
 
-Identificación de protocolos y puertos.
+- Observación del tráfico de red.
 
-Reconocimiento de comunicaciones que requieren revisión.
+- Identificación de protocolos y puertos.
 
-Interpretación de alertas preliminares.
+- Reconocimiento de comunicaciones que requieren revisión.
 
-Elaboración de informes técnicos.
+- Interpretación de alertas preliminares.
 
-Estado del proyecto
+- Elaboración de informes técnicos.
+
+## 9. Estado del proyecto
 
 Completado.
+
+## 10. Autor
+
+**Yamir Manuel Del Carpio Meza**
+
+Proyecto desarrollado como parte de la formación práctica en Python aplicado a la ciberseguridad, orientada al perfil de Analista de Ciberseguridad SOC Nivel 1.

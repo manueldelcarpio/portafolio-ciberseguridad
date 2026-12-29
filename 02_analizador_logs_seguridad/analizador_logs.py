@@ -52,6 +52,9 @@ def contar_intentos_por_ip():
             if "LOGIN_FAILED" in registro:
 
                 partes = registro.split("|")
+                if len(partes) < 5 or "IP:" not in partes[3]:
+                    print(f"[ADVERTENCIA] Registro mal formado: {registro.strip()}")
+                    continue
 
                 ip = partes[3].replace("IP:", "").strip()
 

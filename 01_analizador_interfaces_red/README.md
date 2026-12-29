@@ -1,102 +1,148 @@
-Proyecto 01: Analizador de Interfaces de Red con Python
+# Proyecto 01: Analizador de Interfaces de Red con Python
 
-1. Descripción
+## 1. Descripción
 
-Proyecto práctico de ciberseguridad desarrollado con Python para identificar, analizar y evaluar las interfaces de red de un equipo.
+Herramienta de análisis básico de interfaces de red desarrollada con Python. Permite recopilar información de las interfaces disponibles en un equipo, identificar sus direcciones IP y MAC, comprobar su estado operativo y generar observaciones preliminares.
 
-El programa recopila información de las interfaces, clasifica direcciones IPv4, identifica estados operativos y genera observaciones sobre posibles situaciones que requieren revisión.
+El programa también genera un informe automático en formato TXT con los resultados del análisis.
 
-2. Objetivos
+## 2. Objetivos
 
-Identificar las interfaces de red disponibles.
+- Identificar las interfaces de red disponibles.
+- Obtener direcciones IPv4 y MAC.
+- Detectar interfaces activas e inactivas.
+- Clasificar direcciones IPv4.
+- Identificar configuraciones que requieren revisión.
+- Asignar prioridades preliminares de revisión.
+- Generar un resumen ejecutivo.
+- Crear un informe automático en formato TXT.
 
-Obtener direcciones IPv4 y MAC.
+## 3. Tecnologías y herramientas
 
-Detectar interfaces activas e inactivas.
+- Python 3.
+- psutil.
+- socket.
+- platform.
+- ipaddress.
+- Visual Studio Code.
+- Windows.
 
-Clasificar direcciones IPv4.
+**Dependencias:** `psutil` es la única biblioteca externa. Los demás módulos utilizados pertenecen a la biblioteca estándar de Python.
 
-Identificar configuraciones que requieren revisión.
+## 4. Funcionalidades
 
-Asignar prioridades de revisión.
+### Identificación de interfaces
 
-Generar un resumen ejecutivo.
+- Nombre de las interfaces de red.
+- Estado operativo UP o DOWN.
+- Direcciones IPv4.
+- Direcciones MAC.
 
-Crear un informe automático en formato TXT.
+### Clasificación de direcciones IP
 
-3. Herramientas utilizadas
+- IP privada.
+- IP pública.
+- APIPA (enlace local).
+- Loopback.
+- Dirección especial.
 
-Python 3.
+### Evaluación preliminar
 
-Visual Studio Code.
+- Identificación de interfaces inactivas.
+- Observaciones sobre direcciones APIPA.
+- Clasificación de prioridades de revisión.
+- Resumen de interfaces activas e inactivas.
 
-Biblioteca psutil.
+### Generación de informes
 
-Biblioteca socket.
+El programa genera automáticamente el archivo `informe_interfaces.txt`, que contiene los resultados del análisis y la fecha y hora de ejecución.
 
-Biblioteca ipaddress.
+## 5. Requisitos previos
 
-Biblioteca platform.
+Para ejecutar el proyecto se necesita:
 
-Biblioteca datetime.
+- Windows.
+- Python 3 instalado.
+- pip, el gestor de paquetes de Python.
+- Conexión a Internet para instalar la dependencia, si todavía no está instalada.
 
-Biblioteca io.
+## 6. Instalación
 
-4. Funcionalidades
+**Paso 1.** Descargar o clonar el repositorio de GitHub.
 
-Identificación de interfaces de red.
+**Paso 2.** Abrir una terminal y acceder a la carpeta del proyecto:
 
-Detección de estados UP y DOWN.
+```powershell
+cd 01_analizador_interfaces_red
+```
 
-Identificación de direcciones IPv4 y MAC.
+**Paso 3.** Crear un entorno virtual:
 
-Clasificación de direcciones IP:
+```powershell
+python -m venv .venv
+```
 
-IP privada.
+**Paso 4.** Activar el entorno virtual:
 
-IP pública.
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
-APIPA (enlace local).
+**Paso 5.** Instalar la dependencia:
 
-Loopback.
+```powershell
+python -m pip install psutil
+```
 
-Dirección especial.
+## 7. Ejecución
 
-Evaluación de observaciones.
+Desde la terminal, dentro de la carpeta del proyecto, ejecutar:
 
-Clasificación de prioridades.
-
-Generación de resumen ejecutivo.
-
-Generación de informes con fecha y hora.
-
-5. Ejecución
-
-Desde la terminal de Visual Studio Code:
-
+```powershell
 python analizador_interfaces.py
+```
 
-El programa genera automáticamente el archivo:
+El programa comenzará a analizar las interfaces de red del equipo.
 
+Al finalizar, mostrará los resultados en la terminal y generará automáticamente:
+
+```text
 informe_interfaces.txt
+```
 
-6. Archivos del proyecto
+## 8. Estructura del proyecto
 
-analizador_interfaces.py: código fuente del analizador.
+```text
+01_analizador_interfaces_red/
+│
+├── analizador_interfaces.py
+├── informe_interfaces.txt
+└── README.md
+```
 
-informe_interfaces.txt: informe generado durante la ejecución.
+El archivo `informe_interfaces.txt` se genera durante la ejecución. No es necesario crearlo manualmente.
 
-README.md: documentación del proyecto.
-
-7. Aplicación en un SOC Nivel 1
+## 9. Aplicación en un SOC Nivel 1
 
 Este proyecto permite practicar tareas iniciales de reconocimiento y diagnóstico de interfaces de red.
 
-Puede apoyar la identificación de interfaces inactivas, direcciones APIPA y configuraciones que requieren comprobaciones adicionales.
+Sus resultados pueden ayudar a identificar:
 
-Los resultados son indicadores iniciales y no constituyen por sí solos evidencia de un incidente de seguridad.
+- Interfaces de red inactivas.
+- Direcciones APIPA.
+- Configuraciones que requieren comprobaciones adicionales.
+- Información básica del entorno de red.
 
-8. Autor
+Los resultados son indicadores iniciales que requieren validación y análisis adicional. No constituyen por sí solos evidencia de un incidente de seguridad.
+
+## 10. Limitaciones
+
+- El análisis se limita a la información disponible en el equipo donde se ejecuta.
+- Los resultados dependen de la configuración de red del sistema.
+- La herramienta no realiza monitoreo continuo.
+- Las observaciones generadas no sustituyen un análisis de seguridad especializado.
+
+## 11. Autor
 
 Yamir Manuel Del Carpio Meza
 
